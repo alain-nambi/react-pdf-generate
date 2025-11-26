@@ -4,6 +4,7 @@ const FormComponent = ({ onPreview }) => {
   const [name, setName] = useState("");
 
   const handleChange = (e) => {
+    // console.log(e.target.value);
     setName(e.target.value);
   };
 
@@ -14,6 +15,7 @@ const FormComponent = ({ onPreview }) => {
   const handleKeyPress = (e) => {
     if (e.key === "Enter") {
       handlePreview();
+      // console.log("Enter key pressed");
     }
   };
 
